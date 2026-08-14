@@ -1,0 +1,18 @@
+# dsh-roundtable bundle patch: 作为 profile 的一个 bundle 层被自动加载。
+# 发布到 GitHub / npm 后,用户无需手动编辑任何配置,只需:
+#   dsh plugin --profile web add <包名或github地址>
+# pnpm 安装完成后,Harness 检测到本文件(package.json 的 dsh.bundle.patch)
+# 会自动把本层并入 profile 的 include 树。
+- insert:
+    - id: roundtable
+      name: 'dsh-roundtable'
+      config:
+        deliverWindowMs: 2000
+        digestFloorCount: 5
+        maxMessageLength: 2000
+        maxSeats: 32
+        defaultWorkers: 10
+        defaultAssistants: 2
+        maxRatePerMinute: 10
+        keepChildrenAfterEnd: true
+        deliverEnabled: true

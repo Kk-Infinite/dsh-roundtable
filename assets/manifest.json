@@ -1,0 +1,21 @@
+{
+  "table": "圆桌.png",
+  "tableGif": null,
+  "avatar": "头像.png",
+  "sounds": {},
+  "seatOverrides": {},
+  "modelIcons": {
+    "deepseek": "ai-icons/deepseek-color.png",
+    "claude": "ai-icons/claude-color.png",
+    "anthropic": "ai-icons/anthropic.png",
+    "gemini": "ai-icons/gemini-color.png",
+    "grok": "ai-icons/grok.png",
+    "kimi": "ai-icons/kimi-color.png",
+    "minimax": "ai-icons/minimax-color.png",
+    "openai": "ai-icons/openai.png",
+    "gpt": "ai-icons/openai.png",
+    "qwen": "ai-icons/qwen-color.png",
+    "zhipu": "ai-icons/zhipu-color.png",
+    "glm": "ai-icons/zhipu-color.png"
+  }
+}
